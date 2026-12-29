@@ -64,7 +64,7 @@
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-node-resolve": "^16.1.0",
-    "@rollup/plugin-typescript": "^12.3.1",
+    "@rollup/plugin-typescript": "^12.4.0",
     "@types/node": "^26.6.12",
     "@types/vscode": "^1.146.0",
     "@vitest/coverage-v8": "^4.1.11",
