@@ -71,7 +71,7 @@
     "@vscode/test-web": "^0.0.81",
     "@vscode/vsce": "^4.1.1",
     "prettier": "^3.10.2",
-    "rollup": "^4.70.0",
+    "rollup": "^5.2.1",
     "typescript": "^7.1.2",
     "vite": "^8.4.0",
     "vitest": "^4.1.11",
